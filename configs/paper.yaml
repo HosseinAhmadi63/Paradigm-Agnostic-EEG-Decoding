@@ -1,0 +1,37 @@
+datasets:
+  - Lee2019_MI
+  - Cho2017
+  - Lee2019_ERP
+  - BI2014a
+  - Lee2019_SSVEP
+  - Wang2016
+
+paths:
+  data_root: data/cache
+  results_root: results
+
+classical:
+  n_jobs: -1
+  select_k: 1000
+  random_seed: 2026
+
+deep:
+  batch_size: 64
+  max_epochs: 200
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  lr_patience: 7
+  lr_factor: 0.5
+  min_lr: 0.00001
+  early_stopping_patience: 20
+  gradient_clip_norm: 1.0
+  validation_fraction: 0.15
+  seeds: [11, 29, 47]
+  num_workers: 0
+  save_checkpoints: true
+
+statistics:
+  bootstrap_resamples: 10000
+  permutation_resamples: 100000
+  alpha: 0.05
+  random_seed: 2026

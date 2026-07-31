@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Please cite the associated paper when using this code."
+title: "Paradigm-Agnostic EEG Decoding"
+type: software
+version: 1.0.0
+date-released: 2026-07-31
+license: MIT
+authors:
+  - family-names: Ahmadi
+    given-names: Hossein
+  - family-names: Siahpoosh
+    given-names: Mahnaz
+  - family-names: Mesin
+    given-names: Luca
+repository-code: "https://github.com/HosseinAhmadi63/Paradigm-Agnostic-EEG-Decoding"
+preferred-citation:
+  type: article
+  title: "Toward Paradigm-Agnostic EEG Decoding: Benchmarking Handcrafted and Topographic Representations Across MI, P300, and SSVEP"
+  authors:
+    - family-names: Ahmadi
+      given-names: Hossein
+    - family-names: Siahpoosh
+      given-names: Mahnaz
+    - family-names: Mesin
+      given-names: Luca
+  year: 2026

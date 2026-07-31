@@ -1,0 +1,2 @@
+# Complete environment for the paper pipeline
+-e .[full]
